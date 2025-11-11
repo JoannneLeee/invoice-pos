@@ -22,6 +22,8 @@
 ## Create Invoice
 <img width="1470" height="830" alt="image" src="https://github.com/user-attachments/assets/9d4083f1-fb38-40a2-92c3-1caeb65d5974" />
 <img width="1470" height="830" alt="image" src="https://github.com/user-attachments/assets/f9bc3cd0-caa7-4d65-995e-7cc2dbd4059b" />
+<img width="1470" height="830" alt="image" src="https://github.com/user-attachments/assets/d03964ea-c918-46d5-b4b0-54831358bed5" />
+
 
 ## Timeline Revenue
 <img width="1470" height="396" alt="image" src="https://github.com/user-attachments/assets/5c26018f-b0df-42a6-847c-079f0e55b7fe" />
