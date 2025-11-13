@@ -29,5 +29,41 @@
 <img width="1470" height="396" alt="image" src="https://github.com/user-attachments/assets/5c26018f-b0df-42a6-847c-079f0e55b7fe" />
 <img width="1470" height="923" alt="image" src="https://github.com/user-attachments/assets/d07a117e-4ef8-4b4e-92dc-d05052ea2b8f" />
 
+## Installation and Setup
+
+### 1. Clone the Repository
+```
+git clone https://github.com/JoannneLeee/invoice-pos.git
+cd invoice-pos
+```
+
+### 2. Setup Backend (Server)
+```
+cd BE/src
+npm install
+node main.js
+```
+The Backend will run on
+```
+http://localhost:3000
+```
+### 3. Setup Frontend (Client)
+```
+cd ../frontend
+npm install
+npm start
+```
+The Frontend will run on
+```
+http://localhost:5173
+```
+
+
+
+
+
+
+
+
 
 
